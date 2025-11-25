@@ -1,0 +1,1 @@
+chromadb-no-telemetry @ https://test-files.pythonhosted.org/packages/32/83/3709db6c473576e2a76aad64985d511f1fec067d15071d7fa85c6b7d9ee4/chromadb_no_telemetry-0.5.2320.tar.gz#sha256=8659079fa2175d809568bd68da72df340b98a4e85b2a6d480a30019bc6676ded
