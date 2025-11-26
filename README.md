@@ -10,7 +10,7 @@ This project provides a semantic search system for files stored on your local fi
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/tookser/chromadb-pet
+git clone https://github.com/tookser/chromadb-pet.git
 cd chromadb-pet
 python -m venv venv
 source venv/bin/activate
